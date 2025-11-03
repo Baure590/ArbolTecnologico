@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto - Árbol Tecnológico</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="page">
+  <header class="site-header">
+    <a class="logo" href="index.html">Árbol Tecnológico</a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="info.html">Más información</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="content contact-page">
+    <h1>Contacto y Suscripción</h1>
+    <form id="formulario">
+      <label>Nombre:
+        <input type="text" name="nombre" required>
+      </label>
+      <label>Email:
+        <input type="email" name="email" required>
+      </label>
+      <label>Mensaje:
+        <textarea name="mensaje" rows="5"></textarea>
+      </label>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+    <p id="mensajeFinal"></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Proyecto escolar — Árbol Tecnológico Purificador © 2025</p>
+  </footer>
+
+  <script src="js.js"></script>
+</body>
+</html>
